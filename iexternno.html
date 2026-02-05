@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pruebas de practica</title>
+    <script src="externo.js"></script>
+</head>
+<body>
+    <script>// javaScript interno</script>
+    <button onclick="mensajeInterno()">JvScript interno</button>
+
+    <script>//javascript externo</script>
+    <button onclick="mensajeExterno()">JvScript externo</button>
+
+    <script>//javascript inline</script>
+    <button onclick="alert('este es el mensaje inline')">JvScript inline</button>
+
+    <script> //javascript interno</script>
+    <script>
+        function MostrarMensajeInterno() {
+            alert("Este es el mensaje desde el javascript interno");
+        }
+    </script>
+    
+</body>
+</html>
